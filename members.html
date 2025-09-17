@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset = "UTF-8">
+    <!-- Author: Alexander Schlosser
+        Date: 4/24/2024
+        Purpose: Create a website about Red Velvet
+        and include buttons to different pages. 
+        Successfully code this website so it functions
+        correctly
+    -->
+    <!-- Members Page -->
+    <title>Members</title>  <!-- this is the title that will show on the tab -->
+    <body>  <!-- body of members page -->
+        <!-- CSS file is linked to get styles -->
+        <link href="finalProject.css"
+            rel="stylesheet">
+
+        <!-- styles are included that are specific to this page only -->
+        <!-- labels are in black to allow for spacing -->
+        <!-- different mark styles are included for each member according to their designated color -->
+        <style>
+            a {
+                text-decoration: none;
+            }
+
+            span {
+                font-weight: normal;
+                font-size: 16px;
+            }
+
+            .endpage {
+                display: inline;
+            }
+
+            div .endpage a {
+                text-decoration: underline;
+            }
+
+            a strong {
+                text-decoration: none;
+                color: coral;
+                font-size: 16px;
+            }
+
+            .member1 {
+                display: inline;
+            }
+
+            .mark1 mark {
+                background-color: hotpink;
+            }
+
+            div .member1 a {
+                color: hotpink;
+                text-decoration: underline;
+            }
+
+            div .member1 label {
+                text-decoration: none;
+                color: black;
+            }
+
+            .member2 {
+                display: inline;
+            }
+
+            .mark2 mark {
+                background-color: yellow;
+            }
+
+            div .member2 a {
+                color: yellow;
+                text-decoration: underline;
+            }
+
+            div .member2 label {
+                text-decoration: none;
+                color: black;
+            }
+
+            .member3 {
+                display: inline;
+            }
+
+            .mark3 mark {
+                background-color: lightskyblue;
+            }
+
+            div .member3 a {
+                color: lightskyblue;
+                text-decoration: underline;
+            }
+
+            div .member3 label {
+                text-decoration: none;
+                color: black;
+            }
+
+            .member4 {
+                display: inline;
+            }
+
+            .mark4 mark {
+                background-color: lightgreen;
+            }
+
+            div .member4 a {
+                color: lightgreen;
+                text-decoration: underline;
+            }
+
+            div .member4 label {
+                text-decoration: none;
+                color: black;
+            }
+
+            .member5 {
+                display: inline;
+            }
+
+            .mark5 mark {
+                background-color: darkorchid;
+            }
+
+            div .member5 a {
+                color: darkorchid;
+                text-decoration: underline;
+            }
+
+            div .member5 label {
+                text-decoration: none;
+                color: black;
+            }
+        </style>
+
+        <!-- script code used to allow for text-to-speech functionality -->
+
+        <script>
+            function speakText(elementId) {
+                const spokenText = document.getElementById(elementId).textContent;
+
+                if ('speechSynthesis' in window) {
+                    const speech = new SpeechSynthesisUtterance();
+                    speech.text = spokenText;
+
+                    window.speechSynthesis.speak(speech);
+                }
+
+                else {
+                    alert("Your browser does not support text-to-speech functionality")
+                }
+            }
+        </script>
+
+        <!-- beginning of members page -->
+
+        <h1>Members</h1>
+        
+        <!-- this segment of code has the introductory paragraphs about page -->
+        <div>
+            <button onclick="speakText('paragraph1')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph1">Welcome to the Members Page!</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph2')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph2">Here you will learn about each of the 5 members of Red Velvet!</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph3')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph3">Basic information about each member will be provided, as well as fun facts. Links will be given to learn more info.</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph4')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph4"><strong>NOTE:</strong> Credit goes to KProfiles for all information below. Hope you enjoy learning about Red Velvet!</span>
+        </div>
+                
+        <br>
+
+        <!-- Irene's profile: includes text-to-speech functionality and includes basic facts and fun facts -->
+
+        <h2>Irene</h2>
+
+        <div><img src="RedVelvetIrenePicture.jpg" alt="This image is of Red Velvet's Irene,
+                and this is from their latest album, Chill Kill's photoshoot. It depicts
+                Irene in a red dress with her putting a ring on her finger." height="500px"></div>    
+            
+        <br>
+
+        <!-- Irene: Basic Facts -->
+        <div>
+            <button onclick="speakText('m1BFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BFIntro"><strong>Basic Facts</strong></span>
+        </div>
+
+        <br>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF1"><mark>Stage Name:</mark> Irene (아이린)</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF2"><mark>Birth Name:</mark> Bae Ju Hyun (배주현)</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF3"><mark>English Name:</mark> Irene Bae</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF4"><mark>Position:</mark> Leader, Main Rapper, Lead Dancer, Sub Vocalist, Visual, Center</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF5"><mark>Birthday:</mark> March 29, 1991</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF6"><mark>Zodiac Sign:</mark> Aries</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF7"><mark>Height:</mark> 160 cm (5'3")</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF8"><mark>Weight:</mark> 44 kg (99 lbs)</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF9"><mark>Blood Type:</mark> A</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF10"><mark>MBTI Type:</mark> INFJ</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF11')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF11"><mark>Representative Color:</mark> Pink</span>
+        </div>
+            
+        <div class="mark1">
+            <button onclick="speakText('m1BF12')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF12"><mark>Representative Animal:</mark> Rabbit (formerly Cat)</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF13')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF13"><mark>Representative Fruit:</mark> Red-flesh Watermelon</span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF14')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF14"><mark>Representative Weapon:</mark> Axe</span>
+        </div>
+            
+        <div class="mark1">
+            <button onclick="speakText('m1BF15')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF15"><mark>Sub-Unit:</mark><a href="https://kprofiles.com/seulrene-subunit-red-velvet-members-profile/" target="_blank"><strong> IRENE & SEULGI</strong></a></span>
+        </div>
+
+        <div class="mark1">
+            <button onclick="speakText('m1BF16')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BF16"><mark>Instagram:</mark> <label> </label><div class="member1"><a href="https://www.instagram.com/renebaebae/" target="_blank">@renebaebae</a></div></span>
+        </div>
+
+        <br>
+
+        <!-- Irene: Fun Facts -->
+
+        <div>
+            <button onclick="speakText('m1FFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FFIntro"><strong>Fun Facts</strong></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF1">&#x1FA77; Specialties: Acting, Rapping &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF2">&#x1FA77; Family: Parents, younger sibling &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF3">&#x1FA77; Birth Place: Daegu, South Korea &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF4">&#x1FA77; Education: Haknam High School &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF5">&#x1FA77; She was casted in 2009 through public audition &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF6">&#x1FA77; She was a part of the pre-debut team SM Rookies &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF7">&#x1FA77; Hobbies: Dancing, cooking seaweed soup for the members' birthdays &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF8">&#x1FA77; She ranked 41st on TC Candler "The 100 Most Beautiful Faces of 2018" &#x1FA77;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m1FF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1FF9">&#x1FA77; She was close with f(x)'s Amber, another girl group formerly under SM Entertainment &#x1FA77;</span>
+        </div>
+        
+        <br>
+
+        <div>
+            <button onclick="speakText('m1End')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1End">For more fun facts about Irene, click <div class="member1"><a href="https://kprofiles.com/irene-red-velvet-profile/" target="_blank">here</a></div>.</span>
+        </div>
+
+        <!-- end of Irene's profile-->
+
+        <br>
+        <div>-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</div>
+
+        <!-- Seulgi's profile: includes text-to-speech functionality and includes basic facts and fun facts -->
+        
+        <h2>Seulgi</h2>
+
+        <div><img src="RedVelvetSeulgiPicture.jpg" alt="This image is Red Velvet's Seulgi,
+            posing in a black outfit holding a dragonfruit in her hands, referencing some kind 
+            of symbolic meaning. This is from Red Velvet's Chill Kill album's 
+            photoshoot." height="500px"></div>
+
+        <br>
+
+        <!-- Seulgi: Basic Facts -->
+
+        <div>
+            <button onclick="speakText('m1BFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m1BFIntro"><strong>Basic Facts</strong></span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF1"><mark>Stage Name:</mark> Seulgi (슬기)</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF2"><mark>Birth Name:</mark> Kang Seul Gi (강슬기)</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF3"><mark>English Name:</mark> Angela Kang</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF4"><mark>Position:</mark> Main Dancer, Lead Vocalist</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF5"><mark>Birthday:</mark> February 10, 1994</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF6"><mark>Zodiac Sign:</mark> Aquarius</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF7"><mark>Height:</mark> 164 cm (5'5")</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF8"><mark>Weight:</mark> 44 kg (97 lbs)</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF9"><mark>Blood Type:</mark> A</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF10"><mark>MBTI Type:</mark> ISFP</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m1BF12')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF12"><mark>Representative Color:</mark> Yellow</span>
+        </div>
+            
+        <div class="mark2">
+            <button onclick="speakText('m2BF12')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF12"><mark>Representative Animal:</mark> Brown Bear (formerly Unicorn)</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF13')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF13"><mark>Representative Fruit:</mark> Pineapple</span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF14')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF14"><mark>Representative Weapon:</mark> Knife</span>
+        </div>
+            
+        <div class="mark2">
+            <button onclick="speakText('m2BF15')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF15"><mark>Sub-Unit:</mark><a href="https://kprofiles.com/seulrene-subunit-red-velvet-members-profile/" target="_blank"><strong> IRENE & SEULGI</strong></a></span>
+        </div>
+
+        <div class="mark2">
+            <button onclick="speakText('m2BF16')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2BF16"><mark>Instagram:</mark> <label> </label><div class="member2"><a href="https://www.instagram.com/hi_sseulgi/" target="_blank">@hi_sseulgi</a></div></span>
+        </div>
+
+        <br>
+
+        <!-- Seulgi: Fun Facts -->
+
+        <div>
+            <button onclick="speakText('m2FFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FFIntro"><strong>Fun Facts</strong></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF1">&#x1F49B; Specialties: Guitar, Japaneseg &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF2">&#x1F49B; Hobbies: Drawing, playing the guitar &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF3">&#x1F49B; Birth Place: Daegu, South Korea &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF4">&#x1F49B; Birth Place: Ansan, Gyeonggi-do, South Korea &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF5">&#x1F49B; She was casted in 2007 through public audition &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF6">&#x1F49B; Family: Dad, mom, oppa (t/n: older brother), grandmother &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF7">&#x1F49B; Education: Byungmal Middle School; Seoul School of Performing Arts &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF8">&#x1F49B; She ranked 20th on TC Candler "The 100 Most Beautiful Faces of 2018" &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF9">&#x1F49B; Seulgi made her solo debut on October 4, 2022, with the mini album, <em>28 Reasons</em> &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF10">&#x1F49B; She was a part of the pre-debut team SM Rookies and was the first member revealed &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF11')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF11">&#x1F49B; She is friends with f(x)'s Krystal and Sulli (now deceased), as well as Super Junior's Kyuhyun, another boy group under SM Entertainment &#x1F49B;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m2FF12')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2FF12">&#x1F49B;  Seulgi is a part of SM's project girl group, Girls On Top (GOT the beat), consisting of female members from SM's other girl groups. For more info about GOT the beat, click <div class="member2"><a href="https://kprofiles.com/girls-on-top-members-profile/" target="_blank">here</a></div> &#x1F49B;</span>
+        </div>
+        
+        <br>
+
+        <div>
+            <button onclick="speakText('m2End')" class="emoji-button">&#x1F50A;</button>
+            <span id="m2End">For more fun facts about Seulgi, click <div class="member2"><a href="https://kprofiles.com/seulgi-red-velvet-girls-on-top-profile/" target="_blank">here</a></div>.</span>
+        </div>
+
+        <br>
+
+        <!-- end of Seulgi's profile -->
+
+        <div>-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</div>
+
+        <!-- Wendy's profile: includes text-to-speech functionality and includes basic facts and fun facts -->
+        
+        <h2>Wendy</h2>
+
+        <div><img src="RedVelvetWendyPicture.jpg" alt="This image is of Red Velvet'S
+                Wendy, staring directly at the camera in a white dress. This is from Red
+                Velvet's Chill Kill album's photoshoot." height="500px"></div>
+
+        <br>
+
+        <!-- Wendy: Basic Facts -->
+
+        <div>
+            <button onclick="speakText('m3BFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BFIntro"><strong>Basic Facts</strong></span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF1"><mark>Stage Name:</mark> Wendy (웬디)</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF2"><mark>Birth Name:</mark> Son Seung Wan (손승완)</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF3"><mark>English Name:</mark> Wendy Son (웬디손)</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF4"><mark>Position:</mark> Main Vocalist</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF5"><mark>Birthday:</mark> February 21, 1994</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF6"><mark>Zodiac Sign:</mark> Pisces</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF7"><mark>Height:</mark> 160 cm (5'3")</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF8"><mark>Weight:</mark> 47 kg (104 lbs)</span>
+        </div>
+            
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF9"><mark>Blood Type:</mark> O</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF10"><mark>MBTI Type:</mark> ISFP</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF11')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF11"><mark>Representative Color:</mark> Blue</span>
+        </div>
+            
+        <div class="mark3">
+            <button onclick="speakText('m3BF12')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF12"><mark>Representative Animal:</mark> Squirrel (formerly Deer)</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF13')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF13"><mark>Representative Fruit:</mark> Blue-flesh Orange</span>
+        </div>
+
+        <div class="mark3">
+            <button onclick="speakText('m3BF14')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF14"><mark>Representative Weapon:</mark> Scissors</span>
+        </div>
+            
+        <div class="mark3">
+            <button onclick="speakText('m3BF15')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3BF15"><mark>Instagram:</mark><label> </label><div class="member3"><a href="https://www.instagram.com/todayis_wendy/" target="_blank">@todayis_wendy</a></div></span>
+        </div>
+
+        <br>
+
+        <!-- Wendy: Fun Facts -->
+
+        <div>
+            <button onclick="speakText('m3FFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FFIntro"><strong>Fun Facts</strong></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF1">&#x1F499; Family: Parents, an older sister &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF2">&#x1F499; She can speak English and Korean &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF3">&#x1F499; She was a part of the predebut team SM Rookies &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF4">&#x1F499; Birth Place: Seongbuk-dong, Seoul, South Korea &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF5">&#x1F499; She used to be a YouTuber, but she deleted her account &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF6">&#x1F499; Hobbies: Finding rare songs, cooking, walking by cafes, singing &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF7">&#x1F499; Specialties: Musical instruments (piano, guitar, flute, and saxophone) &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF8">&#x1F499; Education: Shattuck-Saint Mary's School; Richmond Hill High School &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF9">&#x1F499; Wendy made her solo debut on April 5, 2021, with the mini album, Like Water &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF10">&#x1F499; She was raised in Canada and Minnesota for 7 years, hence why she can speak English &#x1F499;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m3FF11')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3FF11">&#x1F499; Wendy is a part of SM's project girl group, Girls On Top (GOT the beat), consisting of female members from SM's other girl groups. For more info about GOT the beat, click <div class="member3"><a href="https://kprofiles.com/girls-on-top-members-profile/" target="_blank">here</a></div> &#x1F499;</span>
+        </div>
+        
+        <br>
+
+        <div>
+            <button onclick="speakText('m3End')" class="emoji-button">&#x1F50A;</button>
+            <span id="m3End">For more fun facts about Wendy, click <div class="member3"><a href="https://kprofiles.com/wendy-red-velvet-girls-on-top-profile/" target="_blank">here</a></div>.</span>
+        </div>
+
+        <br>
+
+        <!-- end of Wendy's profile-->
+
+        <div>-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</div>
+
+        <!-- Joy's profile: includes text-to-speech functionality and includes basic facts and fun facts -->
+        
+        <h2>Joy</h2>
+
+        <div><img src="RedVelvetJoyMemberPicture.jpg" alt="This image is Red Velvet's Joy
+            holding a long rifle in a dark forest. She is staring coldly at the camera in a
+            lavender dress. This is from Red Velvet's Chill Kill album's photoshoot. NOTE: 
+            She is not actually plotting to kill someone. This is acting." height="500px"></div>
+        <br>
+
+        <!-- Joy: Basic Facts -->
+
+        <div>
+            <button onclick="speakText('m4BFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BFIntro"><strong>Basic Facts</strong></span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF1"><mark>Stage Name:</mark> Joy (조이)</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF2"><mark>Birth Name:</mark> Park Soo Young (손승완)</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF3"><mark>English Name:</mark> Joy Park</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF4"><mark>Position:</mark> Lead Rapper, Sub Vocalist</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF5"><mark>Birthday:</mark> September 3, 1996</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF6"><mark>Zodiac Sign:</mark> Virgo</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF7"><mark>Height:</mark> 168 cm (5'6")</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF8"><mark>Weight:</mark> 49 kg (108 lbs)</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF9"><mark>Blood Type:</mark> A</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF10"><mark>MBTI Type:</mark> INFJ</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF11')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF11"><mark>Representative Color:</mark> Green</span>
+        </div>
+            
+        <div class="mark4">
+            <button onclick="speakText('m4BF12')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF12"><mark>Representative Animal:</mark> Chick (formerly Canary)</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF13')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF13"><mark>Representative Fruit:</mark> Green Kiwi</span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF14')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF14"><mark>Representative Weapon:</mark> Submachine Gun</span>
+        </div>
+            
+        <div class="mark4">
+            <button onclick="speakText('m4BF15')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF15"><mark>Instagram:</mark><label> </label><div class="member4"><a href="https://www.instagram.com/_imyour_joy/" target="_blank">@_imyour_joy</a></div></span>
+        </div>
+
+        <div class="mark4">
+            <button onclick="speakText('m4BF16')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4BF16"><mark>TikTok:</mark><label> </label><div class="member4"><a href="https://www.tiktok.com/@__imyour_joy?lang=en" target="_blank">@__imyour_joy</a></div></span>
+        </div>
+
+        <br>
+
+        <!-- Joy: Fun Facts -->
+
+        <div>
+            <button onclick="speakText('m4FFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FFIntro"><strong>Fun Facts</strong></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF1">&#x1F49A; She can sing trot &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF2">&#x1F49A; She was not a part of SM Rookies &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF3">&#x1F49A; Family: Parents, two younger sisters &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF4">&#x1F49A; Birth Place: Jeju Island, South Korea &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF5">&#x1F49A; Education: School of Performing Arts Seoul &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF6">&#x1F49A; Hobbies: Watching movies, singing good songs &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF7">&#x1F49A; She was a part of the predebut team SM Rookies &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF8">&#x1F49A; She was casted in 2012 Global Audition in Seoul &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF9">&#x1F49A; Joy made her solo debut on May 31, 2021, with the mini album, <em>Hello</em> &#x1F49A;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m4FF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4FF10">&#x1F49A; She is currently acting in the dramas "The Liar and His Lover" (2017) and "The Great Seducer" (2018) &#x1F49A;</span>
+        </div>
+            
+        <br>
+
+        <div>
+            <button onclick="speakText('m4End')" class="emoji-button">&#x1F50A;</button>
+            <span id="m4End">For more fun facts about Joy, click <div class="member4"><a href="https://kprofiles.com/joy-red-velvet-profile/" target="_blank">here</a></div>.</span>
+        </div>
+
+        <br>
+
+        <!-- end of Joy's profile -->
+
+        <div>-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</div>
+
+        <!-- Yeri's profile: includes text-to-speech functionality and includes basic facts and fun facts -->
+        <h2>Yeri</h2>
+
+        <div><img src="RedVelvetYeriPicture.jpg" alt="This image is of Red Velvet's Yeri, looking
+            at the camera while kneeling on the floor with her arms on the wall. She has a butterfly
+            on her shoulder, which may indicate other symbolism. This is from Red Velvet's Chill
+            Kill album's photoshoot." height="500px"></div>
+        <br>
+
+        <!-- Yeri: Basic Facts -->
+
+        <div>
+            <button onclick="speakText('m5BFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BFIntro"><strong>Basic Facts</strong></span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF1"><mark>Stage Name:</mark> Yeri (예리)</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF2"><mark>Birth Name:</mark> Kim Ye Rim (김예림)</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF3"><mark>English Name:</mark> Katie Kim</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF4"><mark>Position:</mark> Sub Vocalist, Sub Rapper, Maknae</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF5"><mark>Birthday:</mark> March 5, 1999</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF6"><mark>Zodiac Sign:</mark> Pisces</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF7"><mark>Height:</mark> 160 cm (5'3")</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF8"><mark>Weight:</mark> 49 kg (108 lbs)</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF9"><mark>Blood Type:</mark> O</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF10"><mark>MBTI Type:</mark> INTP</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF11')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF11"><mark>Representative Color:</mark> Purple</span>
+        </div>
+            
+        <div class="mark5">
+            <button onclick="speakText('m5BF12')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF12"><mark>Representative Animal:</mark> Turtle</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF13')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF13"><mark>Representative Fruit:</mark> Violet Grape</span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF14')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF14"><mark>Representative Weapon:</mark> Beast</span>
+        </div>
+            
+        <div class="mark5">
+            <button onclick="speakText('m5BF15')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF15"><mark>Instagram:</mark><label> </label><div class="member5"><a href="https://www.instagram.com/yerimiese/" target="_blank">@_imyour_joy</a></div></span>
+        </div>
+
+        <div class="mark5">
+            <button onclick="speakText('m5BF16')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5BF16"><mark>YouTube:</mark><label> </label><div class="member5"><a href="https://www.youtube.com/@yerimiese" target="_blank">yerimiese</a></div></span>
+        </div>
+
+        <br>
+
+        <!-- Yeri: Fun Facts -->
+
+        <div>
+            <button onclick="speakText('m5FFIntro')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FFIntro"><strong>Fun Facts</strong></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF1')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF1">&#x1F49C; She speaks basic English &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF2')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF2">&#x1F49C; Hometown: Seoul, South Korea &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF3')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF3">&#x1F49C; Ariana Grande is her favorite singer &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF4')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF4">&#x1F49C; She joined the group in March 2015 &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF5')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF5">&#x1F49C; Education: Hanlim Multi Art School &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF6')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF6">&#x1F49C; Family: Parents, three younger sisters &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF7')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF7">&#x1F49C; She was a part of the predebut team SM Rookies &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF8')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF8">&#x1F49C; She is the most sociable out of all the girls in Red Velvet &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF9')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF9">&#x1F49C; She never walked in high heels before until filming for Red Velvet's "Automatic" music video &#x1F49C;</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('m5FF10')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5FF10">&#x1F49C; She is close friends with TWICE's Nayeon, a girl group under JYP Entertainment. For more information about TWICE, click <div class="member5"><a href="https://kprofiles.com/twice-members-profile/" target="_blank">here</a></div> &#x1F49C;</span>
+        </div>
+            
+        <br>
+
+        <div>
+            <button onclick="speakText('m5End')" class="emoji-button">&#x1F50A;</button>
+            <span id="m5End">For more fun facts about Yeri, click <div class="member5"><a href="https://kprofiles.com/yeri-red-velvet-profile/" target="_blank">here</a></div>.</span>
+        </div>
+
+        <br>
+        <br>
+
+        <!-- end of Yeri's profile -->
+        <div>_________________________________________________________________________________________________________________________________________________________________</div>
+
+        <!-- end of members' profiles-->
+
+        <br>
+        <br>
+
+        <!-- Concluding paragraphs thanking user for visiting page -->
+
+        <div>
+            <button onclick="speakText('paragraph5')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph5">Thank you so much for reading this page! I hope you will consider stanning Red Velvet or at least consider getting into their music!</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph6')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph6">All credit goes to KProfiles for all the information above. You can visit the Red Velvet page on KProfiles by clicking <div class="endpage"><a href="https://kprofiles.com/red-velvet-members-profile/" target="_blank">here</a></div>.</span>
+        </div>
+
+        <br>
+        <br>
+
+        <!-- Home button to allow user to go back to main page -->
+
+        <div class="center">
+            <a href="index.html">
+                <button class="home-button2">Home</button>
+            </a>
+        </div>
+
+        <!-- end of members page -->
+    </body>
+</html>

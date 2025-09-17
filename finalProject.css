@@ -1,0 +1,233 @@
+/* body style to make all pages have a background color of black */
+body {
+    background-color: black;
+}
+
+/* h1 style that is white, is bold, and is in center of page */
+h1 {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* h2 style that is white, bold, and in center of page */
+h2 {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* h3 style that is white, bold, and in center of page */
+h3 {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* div style that is white and aligned in center of page */
+div {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+}
+
+/* div style that if included with strong element, has white color, centered text, 18px font size, and boldness */
+div strong {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* div elements in fieldset have white text and are aligned to the left */
+fieldset div {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    text-align: left;
+}
+
+/* span style that makes text white, font size 20px, text is aligned to the center and is bolded */
+span {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* p elements that are white, aligned to the center, marginalized at 0 and with zero padding */
+p {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* p elements with a div element inside have white text, and no margin or padding */
+div p {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* fieldset itself is marginalized to the left at 245px, marginalized to the right at 300px, has a width of 1000 px
+and is centered to the page */
+fieldset {
+    margin-left: 245px;
+    margin-right: 300px;
+    width: 1000px;
+    text-align: center;
+}
+
+/* p elements inside the fieldset are aligned to the left of the fieldset and have white text and no margin/padding */
+fieldset p {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+/* buttons are red with white text and are displayed in one line, as well as have a marginalized top at 10px and a marginalized 
+left at 20px and have a pointer cursor */
+button {
+    background-color: red;
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+/* strong elements inside p elements have bold text and have white text */
+p strong {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+}
+
+/* strong labels in a fieldset have bold and white text */
+fieldset label strong {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+}
+
+/* normal labels in a fieldset have white text */
+fieldset label {
+    color: white;
+}
+
+/* elements using a have an underlined text and are red in color */
+a {
+    text-decoration: underline;
+    color: red;
+}
+
+/* center class that automatically marginalizes elements to the left and right and have 40% width and a cursor pointer */
+.center{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+    cursor: pointer;
+}
+
+/* center2 class that aligns text to the center of a page or element */
+.center2 {
+    text-align: center;
+}
+
+/* ordered list style used in albums page to make two columns of albums */
+ol {
+    list-style-position: inside;
+    padding-left: inherit;
+}
+    ol.center2 > li::before {
+        content: "\A";
+        white-space: pre;
+    }
+
+/* left class used to align items to the left 300px with a width of 20% */
+.left {
+    display: block;
+    float: left;
+    margin-left: 300px;
+    width: 20%;
+}
+
+/* right class used to align items to the right 300px with a width of 20% */
+.right {
+    display: block;
+    float: right;
+    margin-right: 300px;
+    width: 20%;
+}
+
+/* legend is white in text */
+legend {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* home-button1 class with a height of 50px, width of 100px, font size of 25px, marginalized to the left 270px
+and centered to a page */
+.home-button1 {
+    display: flex;
+    height: 50px;
+    width: 100px;
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 270px;
+
+}
+
+/* home-button2 class with a flex display and height of 50px, width of 100px, font size of 25px, marginalized to 
+the left 260px and centered to a page */
+.home-button2 {
+    display: flex;
+    height: 50px;
+    width: 100px;
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 260px;
+}
+
+/* table, th, and td elements all have white text, are centered, have a border of 2px, centered text in the table,
+no margin and an automatic margin, and width of 50% */
+table, th, td {
+    color: white;
+    justify-content: center;
+    font-family: "Times New Roman", Times, serif;
+    align-items: center;
+    border: 2px solid gray;
+    text-align: center;
+    margin: 0 auto;
+    width: 50%;
+}
+
+/* timer element made in finalProject.js for questionnaire page */
+.timerElement {
+    color: white;
+}
+
+/* emoji button used in main menu and other pages for text-to-speech functionality via a button */
+.emoji-button {
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+}

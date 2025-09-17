@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset = "UTF-8">
+    <!-- Author: Alexander Schlosser
+        Date: 4/24/2024
+        Purpose: Create a website about Red Velvet
+        and include buttons to different pages. 
+        Successfully code this website so it functions
+        correctly
+    -->
+    <!-- Main Page -->
+    <title>Red Velvet</title>  <!-- this is the title that will show on the tab -->
+    <body>  <!-- body of code -->
+        <link href="finalProject.css"
+            rel="stylesheet">
+
+        <!-- styles specifically needed for main page are included in this file; others are in the CSS file -->
+        <style> 
+            span {
+                font-weight: normal;
+                font-size: 16px;
+            }
+
+            .button-container {
+                display: flex;
+                justify-content: space-between;
+                margin-top: 10px;
+                margin-left: 250px;
+                margin-right: 250px;
+            }
+
+            .button-container button {
+                padding: 10px 20px;
+                background-color: red;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        </style>
+
+        <!-- specific script function made to add text-to-speech functionality -->
+        <script>
+            function speakText(elementId) {
+                const spokenText = document.getElementById(elementId).textContent;
+
+                if ('speechSynthesis' in window) {
+                    const speech = new SpeechSynthesisUtterance();
+                    speech.text = spokenText;
+
+                    window.speechSynthesis.speak(speech);
+                }
+
+                else {
+                    alert("Your browser does not support text-to-speech functionality")
+                }
+            }
+        </script>
+
+        <!-- beginning of main page -->
+        <h1>Red Velvet</h1>
+
+        <!-- introductory paragraphs that allow text-to-speech functionality via an emoji button of a volume icon -->
+        <div>
+            <button onclick="speakText('paragraph1')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph1">Welcome to the website all about the sensational K-pop group, Red Velvet!</span>
+        </div>
+
+        <br>
+
+        <div>
+            <button onclick="speakText('paragraph2')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph2">Credit goes to <a href="https://kprofiles.com/red-velvet-members-profile/" target="_blank">KProfiles</a> for most, if not all the information on this website!</span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph3')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph3">You can learn about Red Velvet by clicking the buttons below: <p style="color: black;">Albums, Members, and Questionnaire</p></span>
+        </div>
+    
+        <br>
+
+        <!-- buttons that will redirect user to different pages of website-->
+
+        <div class="button-container">
+            <a href="albums.html">
+                <button>Albums</button>
+            </a>
+        
+            <a href="members.html">
+                <button>Members</button>
+            </a>
+        
+            <a href="questionnaire.html">
+                <button>Questionnaire</button>
+            </a>
+        </div>
+    
+        </br>
+        <br>
+
+        <!-- Below image uses class called 'center' to center the image on page -->
+    
+        <img src="RedVelvetGroupImageMain.jpg" alt="This is 
+        a group image of the Red Velvet members! This is from a
+        photoshoot of their latest comeback, Chill Kill."
+        class="center">
+    
+        <br>
+        <br>
+
+        <!-- Paragraphs about Red Velvet are included in below code and text-to-speech functionality is allowed, split in two paragraphs-->
+
+        <div>
+            <button onclick="speakText('paragraph4')" class="emoji-button">&#x1F50A;</button>
+                <span id="paragraph4">Red Velvet is a 5-member girl group formed by SM Entertainment. The members consist of Irene, Seulgi, Joy, Wendy, and Yeri. The group debuted on August 4, 2014, with their debut single, "Happiness". 
+                    <br> Originally, the group only had 4 members, which were Irene, Seulgi, Joy, and Wendy. The 5th member, Yeri, did not join the group until their second comeback, "Ice Cream Cake", which was released on
+                    <br> March 17, 2015. The reason why Yeri did not join the group at debut is because she was only 15 years old and was too young to debut. However, since "Ice Cream Cake", Red Velvet has remained with 5
+                    <br> members and have released 3 singles, 3 full albums, 2 repackaged albums, a Japanese compilation album, and 13 mini albums. Along with that, Seulgi, Wendy, and Joy have all had their solo debuts and Wendy
+                    <br> just made her solo comeback this year with the title track, "Wish You Hell". Irene and Yeri have not made their solo debut yet, though there is speculation of Irene making her solo debut this year, but this has not been confirmed.
+                </span>
+        </div>
+
+        <br>
+        <br>
+
+        <div>
+            <button onclick="speakText('paragraph5')" class="emoji-button">&#x1F50A;</button>
+                <span id="paragraph5">Red Velvet also has a subunit called Red Velvet - Irene & Seulgi, featuring a subunit of Irene and Seulgi. The subunit made their debut in 2020 with the title track "Monster", and they released a mini album
+                    <br> with the same name. They also released a single titled "Naughty" in the same year. Wendy made her solo debut in April 2021, with the song "Like Water", and a mini album with the same name. Joy made her 
+                    <br> debut at the end of May 2021 with the title track "Hello", and a mini album with the same name. She has not yet made her solo comeback. Seulgi made her solo debut in October 2022, with the title track "28
+                    <br> Reasons" and a mini album with the same name. Red Velvet's latest comeback was in November 2023, with the title track "Chill Kill" and their third full album with the same name. One thing to note with
+                    <br> the group, Red Velvet, is that they do not stick to one singular concept. In fact, Red Velvet is an incredibly versatile group and have pulled off concepts in horror, R&B, pop, and much more. In fact, the group
+                    <br> uses their name to their advantage. Red Velvet have "Red" and "Velvet" concepts. Their "Red" concept consists of their lighthearted, fun, and bright concepts and include songs that are upbeat and cheerful.
+                    <br> However, the group's "Velvet" concepts consist of R&B sounds and darker concepts, such as horror. The group have been shown to mix their concepts into some albums together, so some albums may be both concepts.
+                </span>
+        </div>
+    
+        <br>
+        <br>
+
+        <!-- table of 'Red' and 'Velvet' concepts -->
+
+        <div>
+            <button onclick="speakText('paragraph6')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph6">Here is a table of all the "Red" and "Velvet" title tracks so far:
+        </div>
+
+        <br>
+
+        <table>
+            <tr>
+                <th>Red</th>
+                <th>Velvet</th>
+            </tr>
+            <tr>
+                <td>Happiness</td>
+                <td rowspan="2">Be Natural</td>
+            </tr>
+            <tr>
+                <td>Ice Cream Cake</td>
+            </tr>
+            <tr>
+                <td>Dumb Dumb</td>
+                <td rowspan="2">Automatic</td>
+            </tr>
+            <tr>
+                <td>Russian Roulette</td>
+            
+            </tr>
+            <tr>
+                <td>Rookie</td>
+                <td rowspan="2">One of These Nights</td>
+            </tr>
+            <tr>
+                <td>Red Flavor</td>
+            </tr>
+            <tr>
+                <td>#Cookie Jar</td>
+                <td rowspan="2">Peek-A-Boo</td>
+            </tr>
+            <tr>
+                <td>Power Up</td>
+            </tr>
+            <tr>
+                <td>SAPPY</td>
+                <td rowspan="2">Bad Boy</td>
+            </tr>
+            <tr>
+                <td>Zimzalabim</td>
+            </tr>
+            <tr>
+                <td>Umpah Umpah</td>
+                <td rowspan="2">RBB (Really Bad Boy)</td>
+            </tr>
+            <tr>
+                <td>Queendom</td>
+            </tr>
+            <tr>
+                <td>Feel My Rhythm</td>
+                <td rowspan="2">Psycho</td>
+            </tr>
+            <tr>
+                <td>WILDSIDE</td>
+            </tr>
+            <tr>
+                <td>Birthday</td>
+                <td rowspan="2">Chill Kill</td>
+            </tr>
+            <tr>
+                <td>Beautiful Christmas</td>
+            </tr>
+        </table>
+    
+        <br>
+        <br>
+
+        <!-- extra paragraph about table above -->
+
+        <div>
+            <button onclick="speakText('paragraph7')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph7">Red Velvet have been known to have many more "Red" comebacks, but have also shown to have a decent amount of "Velvet" comebacks. The last song in the "Red" list, Beautiful Christmas, 
+                <br> features a girl group called aespa. For more information about aespa, click <a href="https://kprofiles.com/aespa-members-profile/" target="_blank">here</a>.
+            </span>
+        </div>
+
+        <br>
+        <br>
+
+        <!-- social media links are given to Red Velvet's accounts -->
+
+        <div>
+            <button onclick="speakText('paragraph8')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph8">Follow Red Velvet on social media using the hyperlinks below:</span>
+        </div>
+        
+        <div>
+            <button onclick="speakText('paragraph9')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph9">YouTube: <a href="https://www.youtube.com/@redvelvet" target="_blank">Red Velvet</a></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph10')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph10">Instagram: <a href="https://www.instagram.com/redvelvet.smtown/?hl=en" target="_blank">redvelvet.smtown</a></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph11')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph11">Twitter / X: <a href="https://twitter.com/RVsmtown?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" target="_blank">@RVsmtown</a></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph12')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph12">Facebook: <a href="https://www.facebook.com/RedVelvet" target="_blank">레드벨벳 (Red Velvet)</a></span>
+        </div>
+
+        <div>
+            <button onclick="speakText('paragraph13')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph13">TikTok: <a href="https://www.tiktok.com/@redvelvet_smtown?lang=en" target="_blank">redvelvet_smtown</a></span>
+        </div>
+
+        <br>
+        <br>
+
+        <!-- concluding paragraph thanking the user for visiting the website -->
+
+        <div>
+            <button onclick="speakText('paragraph14')" class="emoji-button">&#x1F50A;</button>
+            <span id="paragraph14">Thank you so much for visiting the website of Red Velvet! Please feel free to click any of the three buttons at the top of the page to learn more about Red Velvet. Credits go to SM Entertainment, Red Velvet, and
+                <br> KProfiles. I hope you enjoy learning about this group that is so special to me. Anyways, enjoy the website and stan Red Velvet.
+            </span>
+        </div>
+
+        <br>
+
+        <!-- end of main page -->
+    </body> 
+</html>

@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset = "UTF-8">
+    <!-- Author: Alexander Schlosser
+        Date: 4/24/2024
+        Purpose: Create a website about Red Velvet
+        and include buttons to different pages. 
+        Successfully code this website so it functions
+        correctly
+        Also include a timer, decision, and loop in JavaScript file and include CSS file of styles to be used 
+    -->
+
+    <!-- Albums Page-->
+    <title>Albums</title>  <!-- this is the title that will show on the tab -->
+    <body> <!-- body of albums page -->
+        <!-- CSS file is linked to this page -->
+        <link href="finalProject.css"
+            rel="stylesheet">
+
+        <!-- specific elements are stylized to function for this page -->
+        <!-- our columns of albums are created and formatted via containers -->
+        <!-- many small breaks are added to make sure albums align on both sides -->
+        <!-- specifically formatted 'Home' button is used -->
+        <style>
+            .container {
+                display: flex;
+                justify-content: space-between;
+                margin: 60px;
+            }
+
+            .left-container,
+            .right-container {
+                flex-basis: 45%;
+            }
+
+            .left-container ol,
+            .right-container ol {
+                padding-left: 0;
+            }
+
+            .left-container ol li,
+            .right-container ol li {
+                text-align: center;
+                color: white;
+                font-family: "Times New Roman", Times, serif;
+                margin-bottom: 2px;
+                justify-content: center; 
+            }
+
+            .left-container img,
+            .right-container img {
+                width: 50%;
+                height: auto;
+            }
+
+            .small-br1 {
+                line-height: 0.75em;
+            }
+
+            .small-br2 {
+                line-height: 1em;
+            }
+
+            .small-br3 {
+                line-height: 0.5em;
+            }
+
+            .small-br4 {
+                line-height: 0.39em;
+            }
+
+            .small-br5 {
+                line-height: 0.29em;
+            }
+
+            .small-br6 {
+                line-height: 0.65em;
+            }
+
+            .small-br7 {
+                line-height: 0.8em;
+            }
+
+            .small-br8 {
+                line-height: 0.01em;
+            }
+
+            .small-br9 {
+                line-height: 0.87em;
+            }
+
+            .small-br10 {
+                line-height: 0.35em;
+            }
+
+            .small-br11 {
+                line-height: 0.51em;
+            }
+
+            .small-br12 {
+                line-height: 0.09em;
+            }
+
+            .button {           
+                color: white;
+                font-family: "Times New Roman", Times, serif;
+                font-weight: bold;
+                margin-top: 10px;
+                margin-left: 20px;
+                font-size: 20px;
+                width: auto;
+                height: 200px;
+                justify-content: center;
+            }    
+        </style>
+
+        <!-- script code used to allow for text-to-speech functionality -->
+
+        <script>
+            function speakText(elementId) {
+                const spokenText = document.getElementById(elementId).textContent;
+
+                if ('speechSynthesis' in window) {
+                    const speech = new SpeechSynthesisUtterance();
+                    speech.text = spokenText;
+
+                    window.speechSynthesis.speak(speech);
+                }
+
+                else {
+                    alert("Your browser does not support text-to-speech functionality")
+                }
+            }
+        </script>
+
+        <h1>Albums</h1>
+
+        <!-- beginning of albums page -->
+        <!-- introductory paragraph to talk about albums and mentions links to be used -->
+        <div>Here is a list of all the albums that Red Velvet has released! This consists of singles, mini albums, and full albums!</div>
+        <div>Feel free to click on any of the Apple Music or Spotify links that will direct you to the album on both platforms!</div>
+            
+        <br>
+        <!-- key to show that songs with emoji next to them are the title track on said album -->
+        <div>&#x1F31F;= Title Track</div>
+            
+        <!-- one whole container is made with a left and right container -->
+        <div class="container">
+            <!-- left container is made to create left column of albums -->
+            <div class="left-container">
+                <span>Happiness - Single</span>
+                <div>Release Date: August 4, 2014</div>
+                </br>
+                <img src="RedVelvetHappinessAlbum.jpg" alt="This is the album cover for the single
+                album, 'Happiness'. This is Red Velvet's debut album, and as you can see there is only
+                4 members, since Yeri is not in the group yet due to her age">
+                
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Happiness &#x1F31F;</li>
+                </ol>
+                    
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/happiness-single/905840092" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/6MMkaYzyM0aLZmDBce3nL6?si=tGdZd5JYQCuu-xliu4kJ9Q" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>The 1st Mini Album 'Ice Cream Cake'</span>
+                <div>Release Date: March 17, 2015</div>
+                </br>
+                <img src="RedVelvetIceCreamCakeAlbum.jpg" alt="This is Red Velvet's 1st mini album cover for
+                'Ice Cream Cake'. This is the first era where there are 5 members, as Yeri officially joined the group
+                since she was old enough now.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Ice Cream Cake &#x1F31F;</li>
+                    <li>Automatic &#x1F31F;</li>
+                    <li>Somethin Kinda Crazy</li>
+                    <li>Stupid Cupid</li>
+                    <li>Take It Slow</li>
+                    <li>Candy</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-1st-mini-album-ice-cream-cake-ep/977068452" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/27cBQ5FDqv0xLgiJ7qNpZr?si=GBpKySXbSeqZuO5lKtzD9Q" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+
+                <span>The Velvet - The 2nd Mini Album</span>
+                <br>
+                <div>Release Date: March 17, 2016</div>
+                </br>
+
+                <img src="RedVelvetTheVelvetAlbum.jpg" alt="This is Red Velvet's 2nd
+                mini album cover, 'The Velvet'. The members are dressed in gowns, signaling
+                a slow album, which is true. This album has many ballads, and it is the second
+                album with a Velvet concept.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>One of These Nights &#x1F31F;</li>
+                    <li>Cool Hot Sweet Love</li>
+                    <li>Light Me Up</li>
+                    <li>Rose Scent Breeze</li>
+                    <li>One of These Nights (De-Capo Version)</li>
+                    <li>One of These Nights (Joe Millionaire Version)</li>
+                    <li>One of These Nights (Piano Version)</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-velvet-the-2nd-mini-album/1092931330" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/2qgl7dAgslqL1w2l2wQhMA?si=D0J0J7miRTaTyN_YZEPEhw" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                    
+                <span>Rookie - The 4th Mini Album</span>
+                <br>
+                <div>Release Date: February 1, 2017</div>
+                </br>
+                <img src="RedVelvetRookieAlbum.jpg" alt="This is the album cover for Red Velvet's 
+                4th mini album, 'Rookie'. There are duplicates of the members on the cover and the
+                members are in cutesy outfits and red dresses, meaning this album has cutelike songs.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Rookie &#x1F31F;</li>
+                    <li>Little Little</li>
+                    <li>Happily Ever After</li>
+                    <li>Talk To Me</li>
+                    <li>Body Talk</li>
+                    <li>Last Love</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/rookie-the-4th-mini-album-ep/1199263787" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/5Bg49LEfyoZzKpQsEwRCtI?si=XOgB4uM2QKa43nVdMdlcBQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>Perfect Velvet - The 2nd Album</span>
+                <br>
+                <div>Release Date: November 17, 2017</div>
+                <br>
+                <img src="RedVelvetPerfectVelvetAlbum.jpg" alt="This is the album cover for
+                Red Velvet's 2nd full album, 'Perfect Velvet'. The cover depicts three Red Velvet
+                members in giantlike form in red outfits huddled up together. There is a house in front
+                and two of the other members are standing out in front of the house staring at the house.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>피카부 Peek-A-Boo &#x1F31F;</li>
+                    <li>봐 Look</li>
+                    <li>I Just</li>
+                    <li>Kingdom Come</li>
+                    <li>두 번째 데이트 My Second Date</li>
+                    <li>Attaboy</li>
+                    <li>Perfect 10</li>
+                    <li>About Love</li>
+                    <li>달빛 소리 Moonlight Melody</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/perfect-velvet-the-2nd-album/1314273377" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/0rvrbZvaDX5S9ZBhwOwFfH?si=tg8Cil9GRjy659iKOoc-qw" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <p class="small-br4" style="color: black;">...</p>
+
+                <span>#Cookie Jar</span>
+                <br>
+                <div>Release Date: July 4, 2018</div>
+                <br>
+                    
+                <img src="RedVelvetCookieJarAlbum.jpg", alt="This is the album cover
+                for Red Velvet's first Japanese mini album, '#Cookie Jar'. The members are
+                dressed in light-blue outfits and there are cookies on the cover due to the name.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>#Cookie Jar &#x1F31F;</li>
+                    <li>Aitai-tai</li>
+                    <li>'Cause it's you</li>
+                    <li>Dumb Dumb (JP version)</li>
+                    <li>Russian Roulette (JP version)</li>
+                    <li>Red Flavor (JP version)</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/cookie-jar-ep/1400640685" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/4W6K0DP1YlZ48JlvdKCkZh?si=_YXartHLRF6zHBd8Xv3LsA" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <p class="small-br8" style="color: black;">...</p>
+
+                <span>RBB - The 5th Mini Album</span>
+                <br>
+                <div>Release Date: November 30, 2018</div>
+                <br>
+
+                <img src="RedVelvetRBBAlbum.jpg" alt="This is the album cover for Red Velvet's 5th
+                mini album 'RBB', or Really Bad Boy. The members are inside of a fake monster's mouth and they are posed
+                looking confident.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>RBB (Really Bad Boy) &#x1F31F;</li>
+                    <li>Butterflies</li>
+                    <li>So Good</li>
+                    <li>Sassy Me</li>
+                    <li>Taste</li>
+                    <li>RBB (Really Bad Boy) [English Version] &#x1F31F;</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/rbb-the-5th-mini-album-ep/1444409443" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/7rNIvLwIpB2mwOzk20iqIl?si=3Z2pJNbOS3Gw_EiLb8DkxQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>'The ReVe Festival' Day 1</span>
+                <br>
+                <div>Release Date: June 19, 2019</div>
+                <br>
+
+                <img src="RedVelvetTheReVeFestivalDay1Album.jpg" alt="This is the album cover of Red Velvet's first
+                album of their trilogy for 'The ReVe Festival'. This cover depicts a bright festival with a bunch of rides and
+                a carnival-like scene.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Zimzalabim &#x1F31F;</li>
+                    <li>Sunny Side Up!</li>
+                    <li>Milkshake</li>
+                    <li>Bing Bing</li>
+                    <li>Parade</li>
+                    <li>LP</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-reve-festival-day-1-ep/1468948702" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/2nLEiP268mSFZHW5dajM4R?si=Zy1HECwVRXqPvu1W_xSTDQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>'The ReVe Festival' Finale</span>
+                <br>
+                <div>Release Date: December 23, 2019</div>
+                <br>
+
+                <img src="RedVelvetTheReVeFestivalFinaleAlbum.jpg" alt="This album cover is for Red Velvet's
+                third and final album of their trilogy 'The ReVe Festival'. The cover depicts a Christmassy
+                scenery and there is a house with legs poking out, referencing 'The Wizard of Oz'.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Psycho &#x1F31F;</li>
+                    <li>In & Out</li>
+                    <li>Remember Forever</li>
+                    <li>Eyes Locked, Hands Locked</li>
+                    <li>Ladies Night</li>
+                    <li>Jumpin'</li>
+                    <li>Love Is The Way</li>
+                    <li>Carpool</li>
+                    <li>Umpah Umpah &#x1F31F;</li>
+                    <li>LP</li>
+                    <li>Parade</li>
+                    <li>Bing Bing</li>
+                    <li>Milkshake</li>
+                    <li>Sunny Side Up!</li>
+                    <li>Zimzalabim &#x1F31F;</li>
+                    <li>La Rouge (Special Track)</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-reve-festival-finale-ep/1491888504" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/3rVtm00UfbuzWOewdm4iYM?si=fg2B5_jGSnqgr3AhvXmOTA" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>Naughty - Single (IRENE & SEULGI)</span>
+                <br>
+                <div>Release Date: July 20, 2020</div>
+                <br>
+
+                <img src="RedVelvetIreneAndSeulgiNaughtyAlbum.jpg" alt="This is the cover art for
+                the subunit of Red Velvet, with Irene and Seulgi. It is a single with the track 'Naughty'.
+                The album cover seems to be greatly abstract, but it looks like there is hair and hats.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Naughty &#x1F31F;</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/naughty-single/1523595614" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/track/0P8lbWigAHXPKxUG60xh79?si=88f5de25b8444aeb" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <p class="small-br5" style="color: black;">...</p>
+
+                <span>Hello - Special Album (JOY)</span>
+                <br>
+                <div>Release Date: May 31, 2021</div>
+                <br>
+
+                <img src="RedVelvetJoyHelloAlbum.jpg" alt="This is Red Velvet
+                Joy's first solo album cover. This is her solo debut, and Joy
+                is seen looking at the camera with a brightlike aura. Hello is
+                the title of her album.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Hello &#x1F31F;</li>
+                    <li>Je T'aime</li>
+                    <li>Day By Day</li>
+                    <li>If Only (feat. Paul Kim)</li>
+                    <li>Happy Birthday To You</li>
+                    <li>Be There For You</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/hello-special-album-ep/1569172688" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/37mRfTDwQzVbHihypYY8oE?si=L7NAfRuiQpabHtrmRa75sQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <p class="small-br10" style="color: black;">...</p>
+
+                <span>'The ReVe Festival 2022' - Feel My Rhythm</span>
+                <br>
+                <div>Release Date: March 21, 2022</div>
+                <br>
+
+                <img src="RedVelvetTheReVeFestival2022-FeelMyRhythm.jpg" alt="This is the album
+                cover for Red Velvet's 'The ReVe Festival 2022', with Feel My Rhythm. This is the
+                album cover and name of their title track. The cover depicts the 5 Red velvet members
+                wandering in a springlike garden.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Feel My Rhythm &#x1F31F;</li>
+                    <li>Rainbow Halo</li>
+                    <li>Beg For Me</li>
+                    <li>BAMBOLEO</li>
+                    <li>Good, Bad, Ugly</li>
+                    <li>In My Dreams</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-reve-festival-2022-feel-my-rhythm-ep/1614179708" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/3HgoCO9wWuPcNhz8Ip4C46?si=y3AYDE9gQPWh1pjh6DGfRw" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <p class="small-br12" style="color: black;">...</p>
+                    
+                <span>28 Reasons - The 1st Mini Album (SEULGI)</span>
+                <br>
+                <div>Release Date: October 4, 2022</div>
+                <br>
+
+                <img src="RedVelvetSeulgi28ReasonsAlbum.jpg" alt="This is the album cover of Red
+                Velvet's Seulgi's first solo album. The cover depicts Seulgi posing in a 
+                mirror with a dark-like aura. There are also apples on the floor with the 
+                mirror, possibly referencing Snow White.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>28 Reasons &#x1F31F;</li>
+                    <li>Dead Man Runnin'</li>
+                    <li>Bad Boy, Sad Girl (feat. BE'O)</li>
+                    <li>Anywhere But Home</li>
+                    <li>Los Angeles</li>
+                    <li>Crown</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                 <div>Open on <a href="https://music.apple.com/us/album/28-reasons-the-1st-mini-album-ep/1647324049" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/1t5a29WYbJj83iy3RNICHw?si=PCpEW0cWQ-qUzozYdGjh3Q" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <p class="small-br3" style="color: black;">...</p>
+
+                <span>Chill Kill - The 3rd Album</span>
+                <br>
+                <div>Release Date: November 13, 2023</div>
+                <br>
+
+                <img src="RedVelvetChillKillAlbum.jpg" alt="This is the album cover for 
+                Red Velvet's 3rd full album, Chill Kill. It depicts the five members huddled together in
+                the cover staring at the camera">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Chill Kill &#x1F31F;</li>
+                    <li>Knock Knock (Who's There?)</li>
+                    <li>Underwater</li>
+                    <li>Will I Ever See You Again?</li>
+                    <li>Nightmare</li>
+                    <li>Iced Coffee</li>
+                    <li>One Kiss</li>
+                    <li>Bulldozer</li>
+                    <li>Wings</li>
+                    <li>Scenery</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/chill-kill-the-3rd-album/1715358411" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/4UUICitfodUVCNhzmDFbrO?si=i8mAaJdXTGWkB90yyRSFpA" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+
+                <!-- end of left container (column)-->
+            </div>
+
+            <!-- beginning of right container (column)-->
+            <div class="right-container">
+                <span>Be Natural (feat. TAEYONG) - Single</span>
+                <div>Release Date: October 13, 2014 </div>
+                <br>
+                <img src="RedVelvetBeNaturalAlbum.jpg" alt="This album cover
+                is from 'Be Natural', Red Velvet's second single album. It has 
+                the 4 members, since Yeri is still not in the group yet, dressed in
+                black outfits. This song is a remake of S.E.S.'s 'Be Natural'.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist: </strong></p>
+                <ol class="center">
+                    <li>Be Natural (feat. TAEYONG) &#x1F31F;</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/be-natural-feat-taeyong-single/928353453" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/4OeQ9nilS4Sy3efzt0hVFi?si=JVW5y8HHTku9WqSiA4bwdQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>The Red - The 1st Album</span>
+                <div>Release Date: September 9, 2015</div>
+                <br>
+                <img src="RedVelvetTheRedAlbum.jpg" alt="This is the 
+                album cover of Red Velvet's 1st full album, 'The Red'. Due to the
+                name, all 5 members all have red outfits on with vests in their designated
+                colors, each with red hair. There are a couple duplicates in the background
+                as well>">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Dumb Dumb &#x1F31F;</li>
+                    <li>Huff n Puff</li>
+                    <li>Campfire</li>
+                    <li>Red Dress</li>
+                    <li>Oh Boy</li>
+                    <li>Lady's Room</li>
+                    <li>Time Slip</li>
+                    <li>Don't U Wait No More</li>
+                    <li>Day 1</li>
+                    <li>Cool World</li>
+                </ol>
+
+                <!-- muic links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-red-the-1st-album/1037732950" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/6YL9J0E6PGtYzkhyMxnmXd?si=4471Etz9RQKlKC3JlHmFEw" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <p class="small-br1" style="color: black;">...</p>
+                    
+                <span>Russian Roulette - The 3rd Mini Album</span>
+                <div>Release Date: September 7, 2016</div>
+                <br>
+                <img src="RedVelvetRussianRouletteAlbum.jpg" alt="This is the album cover
+                of Red Velvet's 3rd mini album 'Russian Roulette', referring to the dangerous
+                game of killing one another in a group. The cover resembles the words
+                'Russian Roulette' piercing through a heart, sticking with the theme.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>러시안 룰렛 Russian Roulette &#x1F31F;</li>
+                    <li>Lucky Girl</li>
+                    <li>Bad Dracula</li>
+                    <li>Sunny Afternoon</li>
+                    <li>Fool</li>
+                    <li>Some Love</li>
+                    <li>My Dear</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/russian-roulette-the-3rd-mini-album/1151001050" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/6MNlcai3skKLKv5syzFwC3?si=VMjoKwnXTKOqMn69kc-Aiw" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <br>
+                
+                <p class="small-br2" style="color: black;">...</p>
+                    
+                <span>The Red Summer - Summer Mini Album</span>
+                <div>Release Date: July 9, 2017</div>
+                <br>
+                <img src="RedVelvetTheRedSummerAlbum.jpg" alt="The album cover is from
+                Red Velvet's summer mini album, 'The Red Summer'. The cover depicts the members
+                walking ina field with fruits all around them, even having a watermelon as the sky.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Red Flavor &#x1F31F;</li>
+                    <li>You Better Know</li>
+                    <li>Zoo</li>
+                    <li>Mojito</li>
+                    <li>Hear the Sea</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-red-summer-summer-mini-album-ep/1256503505" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/6OXg149IkmbgW7zfzbwgS2?si=d18B4YwMREacet21BghqQQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+
+                <span>The Perfect Red Velvet - The 2nd Album Repackage</span>
+                <div>Release Date: January 29, 2018</div>
+                <br>
+                <img src="RedVelvetThePerfectRedVelvetAlbum.jpg" alt="This is the album
+                cover of Red Velvet's repackaged album of 'Perfect Velvet'. It has the 5 members
+                standing, looking away from the camera, with a bloody-like title art.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Bad Boy &#x1F31F;</li>
+                    <li>All Right</li>
+                    <li>피카부 Peek-A-Boo &#x1F31F;</li>
+                    <li>봐 Look</li>
+                    <li>I Just</li>
+                    <li>Kingdom Come</li>
+                    <li>Time To Love</li>
+                    <li>두 번째 데이트 My Second Date</li>
+                    <li>Attaboy</li>
+                    <li>Perfect 10</li>
+                    <li>About Love</li>
+                    <li>달빛 소리 Moonlight Melody</li>
+                    <li>Bad Boy (Instrumental)</li>
+                    <li>Peek-A-Boo (피카부) (Instrumental)</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-perfect-red-velvet-the-2nd-album-repackage-ep/1341259280" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/0OkJThJls8FO1lutMzMDJ0?si=_nEApPYQQHiFBiZBLrC14A" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <p class="small-br3" style="color: black;">...</p>
+
+                <span>Summer Magic - Summer Mini Album</span>
+                <br>
+                <div>Release Date: August 6, 2018</div>
+                <br>
+                <img src="RedVelvetSummerMagicAlbum.jpg" alt="This is the album
+                cover of Red Velvet's second summer mini album, 'Summer Magic'. The cover
+                shows the 5 members sunbathing in beach chairs, with their eyes closed.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Power Up &#x1F31F;</li>
+                    <li>With You</li>
+                    <li>Mr. E</li>
+                    <li>Mosquito</li>
+                    <li>Hit That Drum</li>
+                    <li>Blue Lemonade</li>
+                    <li>Bad Boy (English Version) [Bonus Track] &#x1F31F;</li>
+                    <li>Red Radio (Special Audio Track)</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/summer-magic-summer-mini-album/1421648323" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/5zWa1ZEUBctbKqvwXbFawo?si=PauP98cZS927jRbtC6F8SQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <p class="small-br9" style="color: black;">...</p>
+
+                <span>SAPPY</span>
+                <br>
+                <div>Release Date: May 29, 2019</div>
+                <br>
+                    
+                <img src="RedVelvetSAPPYAlbum.jpg" alt="This album cover is from Red Velvet's second
+                Japanese mini album 'SAPPY'. It depicts the five members in a garden with hoods on.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>SAPPY &#x1F31F;</li>
+                    <li>Swimming Pool</li>
+                    <li>Sayonara &#x1F31F;</li>
+                    <li>Peek-A-Boo (Japanese Version)</li>
+                    <li>Rookie (Japanese Version)</li>
+                    <li>Power Up (Japanese Version)</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/sappy-ep/1463762079" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/4n2UdASUneo56k6Uk5ZRIb?si=XxMVL0FgSPC43yH9Bw1EqQ" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <p class="small-br8" style="color: black;">...</p>
+                <p class="small-br1" style="color: black;">...</p>
+                <p class="small-br3" style="color: black;">...</p>
+
+                <span>'The ReVe Festival' - Day 2</span>
+                <br>
+                <div>Release Date: August 20, 2019</div>
+                <br>
+
+                <img src="RedVelvetTheReVeFestivalDay2Album.jpg" alt="This album cover
+                is from Red Velvet's second day of 'The ReVe Festival' trilogy. It depicts
+                a purple space-like scenery with carnival and tropical elements.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Umpah Umpah &#x1F31F;</li>
+                    <li>Carpool</li>
+                    <li>Love Is The Way</li>
+                    <li>Jumpin'</li>
+                    <li>Ladies Night</li>
+                    <li>Eyes Locked, Hands Locked</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-reve-festival-day-2-ep/1476513507" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/3DXz6ItR9DzIw9S0h3Cxfc?si=FcGLmGFKQheSTJ5ULlVLhg" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>Monster - The 1st Mini Album (IRENE & SEULGI)</span>
+                <br>
+                <div>Release Date: July 6, 2020</div>
+                <br>
+
+                <img src="RedVelvetIreneAndSeulgiMonsterAlbum.jpg" alt="This album cover is from
+                the subunit of Red Velvet's Irene and Seulgi. It shows the two members caressing each
+                other and in a love-like state. They are not lesbians (but they can be if you want them
+                to be ;)">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Monster &#x1F31F;</li>
+                    <li>Diamond</li>
+                    <li>Feel Good</li>
+                    <li>Jelly</li>
+                    <li>Uncover (Sung by SEULGI) [Bonus Track]</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/monster-the-1st-mini-album-ep/1521791554" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/4DFheSBXhfewjz7SSe4Kyc?si=gtKHIEetShiO9T5c9CKFng" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+
+                <p class="small-br6" style="color: black;">...</p>
+                    
+                <span>Like Water - The 1st Mini Album (WENDY)</span>
+                <br>
+                <div>Release Date: April 5, 2021</div>
+                <br>
+
+                <img src="RedVelvetWendyLikeWaterAlbum.jpg" alt="This album
+                cover is from Red Velvet Wendy's first mini album, 'Like Water'.
+                It shows Wendy staring at the camera in a calm setting.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>When This Rain Stops</li>
+                    <li>Like Water &#x1F31F;</li>
+                    <li>Why Can't You Love Me?</li>
+                    <li>The Road</li>
+                    <li>Best Friend (with SEULGI)</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/like-water-the-1st-mini-album-ep/1560769290" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/1Ao5vWPO13f4l0ldwxOKL7?si=duky6gP6S-izJnhiGx4x5g" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>Queendom - The 6th Mini Album</span>
+                <br>
+                <div>Release Date: August 16, 2021</div>
+                <br>
+
+                <img src="RedVelvetQueendomAlbum.jpg" alt="This album cover
+                is from Red Velvet's 6th mini album 'Queendom'. It depicts the five
+                members out in a field with a excavator with balloons attached to it.">
+                    
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Queendom &#x1F31F;</li>
+                    <li>Pose</li>
+                    <li>Knock On Wood</li>
+                    <li>Better Be</li>
+                    <li>Pushin' N Pullin'</li>
+                    <li>Hello, Sunset</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/queendom-the-6th-mini-album-ep/1580685463" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/6Pe5LGQgU3mmvuRjFMsACV?si=3u3byuPVS_K6L72MXVwBVg" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <p class="small-br10" style="color: black;">...</p>
+                    
+                <span>Bloom</span>
+                <br>
+                <div>Release Date: April 6, 2022</div>
+                <br>
+
+                <img src="RedVelvetBloomAlbum.jpg" alt="This album cover
+                is from Red Velvet's 'Bloom', their first Japanese full album.
+                It depicts the five members staring at the camera, gathered around
+                a table in a floral-like room.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Marionette</li>
+                    <li>WILDSIDE &#x1F31F;</li>
+                    <li>SAPPY &#x1F31F;</li>
+                    <li>Jackpot</li>
+                    <li>#Cookie Jar &#x1F31F;</li>
+                    <li>Snap Snap</li>
+                    <li>Sayonara &#x1F31F;</li>
+                    <li>Aitai-tai</li>
+                    <li>Swimming Pool</li>
+                    <li>'Cause it's you</li>
+                    <li>Color of Love</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/bloom/1613338124" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/4ualu7nMAcmoAqp47YaA95?si=5TP8wEFqTEKhcnJTKBPnog" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+
+                <span>'The ReVe Festival 2022' - Birthday</span>
+                <br>
+                <div>Release Date: November 28, 2022</div>
+                <br>
+
+                <img src="RedVelvetTheReVeFestival2022-BirthdayAlbum.jpg" alt="This album cover is from
+                Red Velvet's second mini album from their 'The ReVe Festival 2022', with this one
+                being the Birthday version, which is the name of the title track. The cover
+                depicts an angry cartoon animal reaching for the camera. It
+                is a very animated and classic cover.">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Birthday &#x1F31F;</li>
+                    <li>BYE BYE</li>
+                    <li>On A Ride</li>
+                    <li>ZOOM</li>
+                    <li>Celebrate</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/the-reve-festival-2022-birthday-ep/1655291569" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/58OR7UoaJkJzqeQGClHzh1?si=Gy37ekKDRU2iFUJsAtUa4A" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <p class="small-br7" style="color: black;">...</p>
+
+                <span>Wish You Hell - The 2nd Mini Album (WENDY)</span>
+                <br>
+                <div>Release Date: March 12, 2024</div>
+                <br>
+
+                <img src="RedVelvetWendyWishYouHellAlbum.jpg" alt="This album cover
+                is from Red Velvet's Wendy's second mini album, 'Wish You Hell'. The name
+                is meant to be taken lightly, but it depicts Wendy in a sports helmet, staring
+                directly at the camera. ">
+
+                <!-- these lines introduce the tracklist and center them in an ordered list -->
+                <p><strong>Tracklist:</strong></p>
+                <ol class="center">
+                    <li>Wish You Hell &#x1F31F;</li>
+                    <li>His Car Isn't Yours</li>
+                    <li>Best Ever</li>
+                    <li>Better Judgement</li>
+                    <li>Queen Of The Party</li>
+                    <li>Vermillion</li>
+                </ol>
+
+                <!-- music links to Apple Music and Spotify included -->
+                <div>Open on <a href="https://music.apple.com/us/album/wish-you-hell-the-2nd-mini-album-ep/1734329717" target="_blank">
+                    Apple Music</a>
+                </div>
+
+                <div>Open on <a href="https://open.spotify.com/album/3f8n88uX0tNvA8HTROgSkr?si=lzw50nwKTmS7y3hTLSnY5Q" target="_blank">
+                    Spotify</a>
+                </div>
+
+                <br>
+                <br>
+                <br>
+                <!-- end of right container/column -->
+            </div>
+            <!-- end of container -->
+        </div>
+
+        <!-- Home button is provided to user to return to main menu -->
+        <div class="center">
+            <a href="index.html">
+                <button class="home-button1">Home</button>
+            </a>
+        </div>    
+    </body> <!-- end of albums page -->

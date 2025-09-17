@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset = "UTF-8">
+    <!-- Author: Alexander Schlosser
+        Date: 4/24/2024
+        Purpose: Create a website about Red Velvet
+        and include buttons to different pages. 
+        Successfully code this website so it functions
+        correctly
+    -->
+    <!-- Questionnaire Page -->
+    <title>Questionnaire</title>  <!-- this is the title that will show on the tab -->
+    <body>  <!-- body of questionnaire page -->
+        <!-- links CSS file to page -->
+        <link href="finalProject.css" rel="stylesheet">
+
+        <!-- links main JavaScript file to page -->
+        <script src="finalProject.js" defer></script>
+
+        <!-- styles specialized for this page specifically-->
+        <!-- different radio containers are made for each question -->
+        <style>
+            .radio-container1 {
+                display: grid;
+                grid-template-columns: auto auto;
+                justify-content: center;
+            }
+
+            .radio-container1 label {
+                margin-left: 120px;
+                margin-right: 70px;
+            }
+
+            .radio-container2 {
+                display: flex;
+                justify-content: center;
+            }
+
+            .radio-container2 label {
+                margin-right: 15px;
+            }
+
+            .radio-container3 {
+                display: grid;
+                justify-content: center;
+            }
+
+            .radio-container3 label {
+                margin-left: 25px;
+            }
+
+            .checkbox-container {
+                display: grid;
+                grid-template-columns: auto auto;
+                justify-content: center;
+            }
+
+            .checkbox-container label {
+                margin-left: 115px;
+                margin-right: 75px;
+            }
+
+            .radio-container4 {
+                display: flex;
+                justify-content: center;
+            }
+
+            .radio-container4 label {
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+
+            button {
+                font-size: 20px;
+                padding: 8px;
+                border-radius: 1px;
+                margin: 20px;
+            }
+        </style>
+
+        <!-- beginning of questionnaire page -->
+        <h1>Questionnaire</h1>
+
+        <!-- introductory paragraphs -->
+        <p>Please fill out the form below!</p>
+        <br>
+
+        <p><strong>NOTE:</strong> "Bias" is your favorite member</p>
+        <p>Thank you and have fun!</p>
+
+        <br>
+
+        <!-- timer function added with 2 minutes shown-->
+        <div id="timer"></div>
+
+        <br>
+
+        <!-- beginning of form/questionnaire -->
+        <form id="questionnaireForm">
+            <fieldset>
+                <legend>Personal Form</legend>
+                <br>
+
+                <label><strong>Favorite Era?</strong></label> <!-- question 1-->
+                <!-- radio buttons are split into two columns -->
+                    <div class="radio-container1">
+                        <label><input type="radio" name="era" value="era1">Happiness</label>
+                        <label><input type="radio" name="era" value="era16">Umpah Umpah</label>
+                        <label><input type="radio" name="era" value="era2">Be Natural</label>
+                        <label><input type="radio" name="era" value="era17">Psycho</label>
+                        <label><input type="radio" name="era" value="era3">Ice Cream Cake</label>
+                        <label><input type="radio" name="era" value="era18">Monster (IRENE & SEULGI)</label>
+                        <label><input type="radio" name="era" value="era4">Dumb Dumb</label>
+                        <label><input type="radio" name="era" value="era19">Naughty (IRENE & SEULGI)</label>
+                        <label><input type="radio" name="era" value="era5">One Of These Nights</label>
+                        <label><input type="radio" name="era" value="era20">Like Water (WENDY)</label>
+                        <label><input type="radio" name="era" value="era6">Russian Roulette</label>
+                        <label><input type="radio" name="era" value="era21">Hello (JOY)</label>
+                        <label><input type="radio" name="era" value="era7">Rookie</label>
+                        <label><input type="radio" name="era" value="era22">Queendom</label>
+                        <label><input type="radio" name="era" value="era8">Red Flavor</label>
+                        <label><input type="radio" name="era" value="era23">Feel My Rhythm</label>
+                        <label><input type="radio" name="era" value="era9">Peek-A-Boo</label>
+                        <label><input type="radio" name="era" value="era24">WILDSIDE</label>
+                        <label><input type="radio" name="era" value="era10">Bad Boy</label>
+                        <label><input type="radio" name="era" value="era25">28 Reasons (SEULGI)</label>
+                        <label><input type="radio" name="era" value="era11">#Cookie Jar</label>
+                        <label><input type="radio" name="era" value="era26">Birthday</label>
+                        <label><input type="radio" name="era" value="era12">Power Up</label>
+                        <label><input type="radio" name="era" value="era27">Chill Kill</label>
+                        <label><input type="radio" name="era" value="era13">RBB</label>
+                        <label><input type="radio" name="era" value="era28">Wish You Hell (WENDY)</label>
+                        <label><input type="radio" name="era" value="era14">SAPPY</label>
+                        <label><input type="radio" name="era" value="eraNo">None of the above</label>
+                        <label><input type="radio" name="era" value="era15">Zimzalabim</label>
+                        <label><input type="radio" name="era" value="eraAll">Love them all / Can't choose</label>
+                            
+                        <br>
+                    </div>
+                    <!-- end of question 1 -->
+                            
+                <br>
+                <br>
+
+                <!-- question 2 -->
+                <label><strong>Bias?</strong></label>
+                    <div class="radio-container2">
+                    <!-- options are given in one line spaced out -->
+                        <label><input type="radio" name="bias" value="member1">Irene</label>
+                        <label><input type="radio" name="bias" value="member2">Seulgi</label>
+                        <label><input type="radio" name="bias" value="member3">Wendy</label>
+                        <label><input type="radio" name="bias" value="member4">Joy</label>
+                        <label><input type="radio" name="bias" value="member5">Yeri</label>
+                        <label><input type="radio" name="bias" value="memberNo">Don't have one</label>
+
+                        <br>
+                    </div>
+                    <!-- end of question 2-->
+                <br>
+                <br>
+
+                <!-- question 3 -->
+                <label><strong>How long have you been a fan since?</strong></label>
+                <br>
+                    <div class="radio-container3">
+                        <label><input type="radio" name="year" value="year0">Debut</label>
+                        <label><input type="radio" name="year" value="year1">2014</label>
+                        <label><input type="radio" name="year" value="year2">2015</label>
+                        <label><input type="radio" name="year" value="year3">2016</label>
+                        <label><input type="radio" name="year" value="year4">2017</label>
+                        <label><input type="radio" name="year" value="year5">2018</label>
+                        <label><input type="radio" name="year" value="year6">2019</label>
+                        <label><input type="radio" name="year" value="year7">2020</label>
+                        <label><input type="radio" name="year" value="year8">2021</label>
+                        <label><input type="radio" name="year" value="year9">2022</label>
+                        <label><input type="radio" name="year" value="year10">2023</label>
+                        <label><input type="radio" name="year" value="year11">2024</label>
+                        <label><input type="radio" name="year" value="yearNo">Not a fan</label>
+
+                        <br>
+                    </div>
+
+                    <!-- end of question 3 -->
+
+                <br>
+
+                <!-- question 4 -->
+                <label><strong>Top 3 albums? (Only check 3 boxes)</strong></label>
+                <br>
+                <!-- instructions given to user to make sure they can complete form -->
+                <label><strong>NOTE:</strong></label>
+                <label>If you have none or can't decide on 3 albums, click the ' <em>NONE # / FILLER ALBUM #</em> ' checkboxes</label>
+                <br>
+                <br>
+                <!-- checkbox container made to split up into two columns -->
+                    <div class="checkbox-container">
+                        <label><input type="checkbox" name="album" value="album1">The 1st Mini Album 'Ice Cream Cake'</label>
+                        <label><input type="checkbox" name="album" value="album14">'The ReVe Festival' Day 2</label>
+                        <label><input type="checkbox" name="album" value="album2">The Red - The 1st Album</label>
+                        <label><input type="checkbox" name="album" value="album15">'The ReVe Festival' Finale</label>
+                        <label><input type="checkbox" name="album" value="album3">The Velvet - The 2nd Mini Album</label>
+                        <label><input type="checkbox" name="album" value="album16">Monster - The 1st Mini Album (IRENE & SEULGI)</label>
+                        <label><input type="checkbox" name="album" value="album4">Russian Roulette - The 3rd Mini Album</label>
+                        <label><input type="checkbox" name="album" value="album17">Like Water - The 1st Mini Album (WENDY)</label>
+                        <label><input type="checkbox" name="album" value="album5">Rookie - The 4th Mini Album</label>
+                        <label><input type="checkbox" name="album" value="album18">Hello - Special Album (JOY)</label>
+                        <label><input type="checkbox" name="album" value="album6">The Red Summer - Summer Mini Album</label>
+                        <label><input type="checkbox" name="album" value="album19">Queendom - The 6th Mini Album</label>
+                        <label><input type="checkbox" name="album" value="album7">Perfect Velvet - The 2nd Album</label>
+                        <label><input type="checkbox" name="album" value="album20">'The ReVe Festival 2022' - Feel My Rhythm</label>
+                        <label><input type="checkbox" name="album" value="album8">The Perfect Red Velvet - The 2nd Album Repackage</label>
+                        <label><input type="checkbox" name="album" value="album21">Bloom</label>
+                        <label><input type="checkbox" name="album" value="album9">#Cookie Jar</label>
+                        <label><input type="checkbox" name="album" value="album22">28 Reasons - The 1st Mini Album (SEULGI)</label>
+                        <label><input type="checkbox" name="album" value="album10">Summer Magic - Summer Mini Album</label>
+                        <label><input type="checkbox" name="album" value="album23">'The ReVe Festival 2022' - Birthday</label>
+                        <label><input type="checkbox" name="album" value="album11">RBB - The 5th Mini Album</label>
+                        <label><input type="checkbox" name="album" value="album24">Chill Kill - The 3rd Album</label>
+                        <label><input type="checkbox" name="album" value="album12">SAPPY</label>
+                        <label><input type="checkbox" name="album" value="album25">Wish You Hell - The 2nd Mini Album (WENDY)</label>
+                        <label><input type="checkbox" name="album" value="album13">'The ReVe Festival' Day 1</label>
+                        <label><input type="checkbox" name="album" value="albumNo1">NONE 1 / FILLER ALBUM 1</label>
+                        <label><input type="checkbox" name="album" value="albumNo2">NONE 2 / FILLER ALBUM 2</label>
+                        <label><input type="checkbox" name="album" value="albumNo3">NONE 3 / FILLER ALBUM 3</label>     
+                    </div>
+                    <!-- end of question 4 -->
+                </br>
+                <br>
+                <br>
+
+                <!-- question 5 -->
+                <label><strong>What type of fan are you?</strong></label>
+                    <div class="radio-container4">
+                    <!-- options given on one line spaced out -->
+                        <label><input type="radio" name="classification" value="type1">Reveluv (Fandom Name)</label>
+                        <label><input type="radio" name="classification" value="type2">Casual Listener</label>
+                        <label><input type="radio" name="classification" value="type3">Not a fan</label>
+                    </div>
+
+                    <!-- end of question 5 -->
+                
+                <br>
+                <!-- end of questionnaire -->
+            </fieldset>
+
+            
+
+            <!-- Submit button calls validateAndSubmit() function from finalProject.js file to validate that
+            all radio buttons are selected and that only 3 checkboxes were checked -->
+            <div style="display: flex; justify-content: center;">
+                <button type="button" onclick="validateAndSubmit()">Submit</button>
+            </div>
+        </form> <!-- end of form -->
+                
+        <br>
+        <br>
+        <!-- end of questionnaire page -->
+    </body>
